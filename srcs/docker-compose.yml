@@ -73,15 +73,16 @@ services:
 
 secrets:
   db_password:
-    file: /home/luxu/data/secrets/db_password.txt
+    file: ../secrets/db_password.txt
   db_root_password:
-    file: /home/luxu/data/secrets/db_root_password.txt
+    file: ../secrets/db_root_password.txt
   credentials:
-    file: /home/luxu/data/secrets/credentials.txt
+    file: ../secrets/credentials.txt
   user_password:
-    file: /home/luxu/data/secrets/user_password.txt
+    file: ../secrets/user_password.txt
 
 #todo:
+# FIRST ❗️：de-comment 'driver: local' below
 #in VM:
 #sudo vim /etc/docker/daemon.json
 #write into file:
@@ -91,9 +92,9 @@ secrets:
 #result: Docker Root Dir: /home/luxu/data/docker
 volumes:
   wordpress_data:
-    driver: local
+    #driver: local
   mariadb_data:
-    driver: local
+    #driver: local
 
 networks:
   inception:
